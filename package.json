@@ -63,6 +63,10 @@
     "renderkid": {
       "css-select": "^7.0.0",
       "htmlparser2": "^12.0.0"
+    },
+    "webpack-dev-server": {
+      "ws": "^8.23.0",
+      "http-proxy-middleware": "^4.2.2"
     }
   }
 }
